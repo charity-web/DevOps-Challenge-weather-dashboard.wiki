@@ -42,7 +42,7 @@ Day 1: Building a weather dashboard using AWS S3 and OpenWeather API
 ├── .env                     # Environment variables file
 ├── .gitignore               # Git ignored files
 ├── requirements.txt         # Python dependencies
-└── README.md                # Project documentation
+└── README.md                # Project documentation```
 
 
 **Setup Instructions**
