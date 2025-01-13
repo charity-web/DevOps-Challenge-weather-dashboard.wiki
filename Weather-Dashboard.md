@@ -28,6 +28,10 @@ Day 1: Building a weather dashboard using AWS S3 and OpenWeather API
    * python-dotenv
    * requests
 
+**Project Output**
+
+![image](https://github.com/user-attachments/assets/0ef35169-f6e7-4fbe-a099-8de42eae64c1)
+
 **Directory Structure:**
 ```weather-dashboard/
 ├── src/                     # Source code directory
@@ -43,12 +47,12 @@ Day 1: Building a weather dashboard using AWS S3 and OpenWeather API
 
 **Setup Instructions**
 1. Clone the repository:
-git clone https://github.com/charity-web/DevOps-Challenge-weather-dashboard.git
+git clone [Link Text](https://github.com/charity-web/DevOps-Challenge-weather-dashboard.git)
 
-3. Install dependencies:
+2. Install dependencies:
 pip install -r requirements.txt
 
-4. Configure environment variables (.env):
+3. Configure environment variables (.env):
 OPENWEATHER_API_KEY=your_api_key
 AWS_BUCKET_NAME=your_bucket_name
 
@@ -58,15 +62,14 @@ aws configure
 5. Run the application:
 python src/weather_dashboard.py
 
-Project Output:
-![Output](https://github.com/user-attachments/assets/1fbbcd56-a02d-401f-8f36-873f17412efb)
-
 Lessons learned:
 How to securely store and manage API keys using environment variables.
 Using Git for version control and tracking project changes.
 Handling errors in distributed systems.
 
-**Challenges faced**: I ran into an issue installing pip on WSL. I fixed it by updating the requests package from version 2.82.2 to 2.31
+Challenges faced: I ran into an issue installing pip on WSL. I fixed it by updating the requests package from version 2.82.2 to 2.31
+
+
 
 
 
